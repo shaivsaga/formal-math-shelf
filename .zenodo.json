@@ -1,0 +1,14 @@
+{
+  "title": "Formal Math Shelf",
+  "upload_type": "software",
+  "description": "Ten unrefereed mathematical results machine-checked with Lean 4.34.1, spanning graph theory, number theory, and combinatorics.",
+  "creators": [
+    {
+      "name": "Pattung, Markus",
+      "affiliation": "shaivsaga"
+    }
+  ],
+  "license": "Apache-2.0",
+  "keywords": ["Lean 4", "formal verification", "mathematics", "graph theory", "number theory", "combinatorics"],
+  "version": "0.2.0"
+}

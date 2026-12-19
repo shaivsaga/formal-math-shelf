@@ -1,0 +1,62 @@
+{
+  "claim_scope": "new-bound",
+  "type_comparison": "upstream proposition",
+  "verification_evidence": {
+    "target": "Arxiv.«2610.09474».chromaticNumber_le_four_of_natDegree_le_17",
+    "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, Release)",
+    "fc_pin": "cf95275ab9c511809aadb90ee53855a2c9054188",
+    "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "declaration_axioms": {
+      "Arxiv.«2610.09474».chromaticNumber_le_four_of_natDegree_le_17": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Arxiv.«2610.09474».chromaticNumber_le_four_of_not_isIntegral": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Arxiv.«2610.09474».chromaticNumber_le_four_of_natDegree_le_14": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Arxiv.«2610.09474».chromaticNumber_le_four_of_natDegree_le_16": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Arxiv.«2610.09474».counterexample_degree_lower_bound": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "pp_all_sha256": "ae57145195b3ae40127513be6698b59c5dd2ef558d55de2afeda91aeb4f2d38b",
+    "replay": "python3 replay.py ../formal-conjectures-replay monomial-cayley-graphs"
+  },
+  "subjects": [
+    {
+      "path": "upstream/lean-toolchain",
+      "sha256": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b"
+    },
+    {
+      "path": "upstream/lake-manifest.json",
+      "sha256": "10d39659a7f19aa47b943cea514371bbd5722c87777579f01bd8a05e331ea626"
+    },
+    {
+      "path": "results/monomial-cayley-graphs/Solution.lean",
+      "sha256": "2fd16495eb03d3c7404909e97c5387386b6cfb89674a0cd3f6985323b1790147"
+    },
+    {
+      "path": "upstream/FormalConjectures/Arxiv/2610.09474/MonomialCayleyGraphs.lean",
+      "sha256": "5ad4a855711ff2ad50f8205d79b0659c540e80fe868412d1bb35384fd4010554"
+    }
+  ]
+}

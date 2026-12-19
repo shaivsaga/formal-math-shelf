@@ -1,0 +1,76 @@
+{
+  "claim_scope": "record-improvement",
+  "type_comparison": "upstream proposition",
+  "verification_evidence": {
+    "target": "WrittenOnTheWallII.GraphConjecture181.conjecture181",
+    "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, Release)",
+    "fc_pin": "cf95275ab9c511809aadb90ee53855a2c9054188",
+    "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "declaration_axioms": {
+      "WrittenOnTheWallII.GraphConjecture181.conjecture181": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "WrittenOnTheWallII.GraphConjecture181.conjecture181_order12": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "WrittenOnTheWallII.GraphConjecture181.Twelve.exact_values": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "pp_all_sha256": "a2a059deb1054507e7ddb0cd1321b8458e78f5b4afa2b71f4a25d99d67314321",
+    "replay": "python3 replay.py ../formal-conjectures-replay wowii-181"
+  },
+  "subjects": [
+    {
+      "path": "upstream/lean-toolchain",
+      "sha256": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b"
+    },
+    {
+      "path": "upstream/lake-manifest.json",
+      "sha256": "10d39659a7f19aa47b943cea514371bbd5722c87777579f01bd8a05e331ea626"
+    },
+    {
+      "path": "results/wowii-181/Solution.lean",
+      "sha256": "e3be23de5a3372b1ca8b4505c29b84753556ff0b05056965540176db22ee702d"
+    },
+    {
+      "path": "results/wowii-181/Exact.lean",
+      "sha256": "c5c0b45e6064835dfabf9e543fdee8ef685befef3f24e99735a73d80d3ffd6ea"
+    },
+    {
+      "path": "upstream/FormalConjectures/WrittenOnTheWallII/GraphConjecture181.lean",
+      "sha256": "f58c64bdfdc022d85c4f07cc8176141b6748d5f359e8167f84ac9ba1f22c41c5"
+    },
+    {
+      "path": "upstream/FormalConjecturesForMathlib/Combinatorics/SimpleGraph/Eccentricity.lean",
+      "sha256": "fc9ee0cc9efeb6cfaf86bd33c543277e39e8d3b2c80073e45666fc4af79e2fc9"
+    },
+    {
+      "path": "upstream/FormalConjecturesForMathlib/Combinatorics/SimpleGraph/VertexDistance.lean",
+      "sha256": "4772b84cbf056f641b44ab8f3199177f71325becc7aa159234033c7b616c5494"
+    },
+    {
+      "path": "upstream/FormalConjecturesForMathlib/Combinatorics/SimpleGraph/Connectivity.lean",
+      "sha256": "d8a809e4c507a7e120c92ea87603486b068e5140a293eed5cb5736d06f1c5b87"
+    },
+    {
+      "path": "upstream/FormalConjecturesForMathlib/Combinatorics/SimpleGraph/Induced.lean",
+      "sha256": "d4b768ecab84a665f1bda16091ad32943886953fc469f77e3e19c94eb3c9452c"
+    },
+    {
+      "path": "upstream/FormalConjecturesForMathlib/Combinatorics/SimpleGraph/SpanningTree.lean",
+      "sha256": "358339430e2f0b7cb09aaa64ee2498445635823ecff23524fc9f35a3b6555b2e"
+    }
+  ]
+}

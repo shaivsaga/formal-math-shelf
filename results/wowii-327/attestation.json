@@ -1,0 +1,55 @@
+{
+  "claim_scope": "exact-minimum",
+  "type_comparison": "upstream proposition",
+  "verification_evidence": {
+    "target": "WrittenOnTheWallII.GraphConjecture327.conjecture327",
+    "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, Release)",
+    "fc_pin": "cf95275ab9c511809aadb90ee53855a2c9054188",
+    "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "declaration_axioms": {
+      "WrittenOnTheWallII.GraphConjecture327.conjecture327": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "WrittenOnTheWallII.GraphConjecture327.least_counterexample_order": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "pp_all_sha256": "18a6c250597633a02b61727f6831cd8fed9183e831a87039ac25278f857d9fd0",
+    "replay": "python3 replay.py ../formal-conjectures-replay wowii-327"
+  },
+  "subjects": [
+    {
+      "path": "upstream/lean-toolchain",
+      "sha256": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b"
+    },
+    {
+      "path": "upstream/lake-manifest.json",
+      "sha256": "10d39659a7f19aa47b943cea514371bbd5722c87777579f01bd8a05e331ea626"
+    },
+    {
+      "path": "results/wowii-327/Solution.lean",
+      "sha256": "e36fc399bbc327220d859d5ffdee85cd105ba57ca3385f03f3a7c51fa1098c27"
+    },
+    {
+      "path": "upstream/FormalConjectures/WrittenOnTheWallII/GraphConjecture327.lean",
+      "sha256": "d9870ce7c8592b54da609ee539bf8356d61af4c3811914470ab425a17c52e167"
+    },
+    {
+      "path": "upstream/FormalConjecturesForMathlib/Combinatorics/SimpleGraph/Domination.lean",
+      "sha256": "280c9718798d667f2e08836455f16e61821f2002b17a84c8d5f4f58020c53b34"
+    },
+    {
+      "path": "upstream/FormalConjecturesForMathlib/Combinatorics/SimpleGraph/WellTotallyDominated.lean",
+      "sha256": "c9e6c9a65beabbafbd76978b60c95910bd71bff1d867b4984db8714644836b27"
+    }
+  ]
+}

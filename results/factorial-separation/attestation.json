@@ -1,0 +1,47 @@
+{
+  "claim_scope": "new-bound",
+  "type_comparison": "upstream proposition",
+  "verification_evidence": {
+    "target": "Arxiv.«2610.25661».quadratic_gap_256_dvd",
+    "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, Release)",
+    "fc_pin": "cf95275ab9c511809aadb90ee53855a2c9054188",
+    "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "declaration_axioms": {
+      "Arxiv.«2610.25661».quadratic_gap_256_dvd": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Arxiv.«2610.25661».quadratic_gap_five_dvd": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "pp_all_sha256": "935e967e075a8a1faa9af6f6dffb9ed3e75bd395e86aede903ea3624c06e6a94",
+    "replay": "python3 replay.py ../formal-conjectures-replay factorial-separation"
+  },
+  "subjects": [
+    {
+      "path": "upstream/lean-toolchain",
+      "sha256": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b"
+    },
+    {
+      "path": "upstream/lake-manifest.json",
+      "sha256": "10d39659a7f19aa47b943cea514371bbd5722c87777579f01bd8a05e331ea626"
+    },
+    {
+      "path": "results/factorial-separation/Solution.lean",
+      "sha256": "4b12182fa6155cbf670655d4360089790ef5e2a80abc7598bd8db22f86b461f2"
+    },
+    {
+      "path": "upstream/FormalConjectures/Arxiv/2610.25661/FactorialSeparation.lean",
+      "sha256": "221a945170c40be1c2635c87dc0da75d136fc6686acfbb726c45598c0f176410"
+    }
+  ]
+}

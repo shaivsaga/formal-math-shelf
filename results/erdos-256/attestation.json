@@ -1,0 +1,56 @@
+{
+  "claim_scope": "new-bound",
+  "type_comparison": "upstream proposition",
+  "verification_evidence": {
+    "target": "Erdos256.erdos_256.variants.bourgain_chang",
+    "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, Release)",
+    "fc_pin": "cf95275ab9c511809aadb90ee53855a2c9054188",
+    "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "declaration_axioms": {
+      "Erdos256.erdos_256.variants.bourgain_chang": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Erdos256.exists_strict_exponents": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Erdos256.log_fStar_isBigO_sqrt": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "pp_all_sha256": "ac37fe8486be46efca3051078636468d9c02ec3951640a2f27dbde461bf0ae23",
+    "replay": "python3 replay.py ../formal-conjectures-replay erdos-256"
+  },
+  "subjects": [
+    {
+      "path": "upstream/lean-toolchain",
+      "sha256": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b"
+    },
+    {
+      "path": "upstream/lake-manifest.json",
+      "sha256": "10d39659a7f19aa47b943cea514371bbd5722c87777579f01bd8a05e331ea626"
+    },
+    {
+      "path": "results/erdos-256/Solution.lean",
+      "sha256": "d01a744ce19d924facf22a82c297aed44caf74f85690ca1016a317b410bbbdee"
+    },
+    {
+      "path": "upstream/FormalConjectures/ErdosProblems/256.lean",
+      "sha256": "f591764907365d3ad71ab83547e3db565faebab8ccd5bd81ac4cd0757fc38f53"
+    },
+    {
+      "path": "upstream/FormalConjecturesForMathlib/Analysis/Asymptotics/Basic.lean",
+      "sha256": "575587f1e453476ac68dd3939614f70be912a150a3a7803089ba72dbe4c30"
+    }
+  ]
+}
