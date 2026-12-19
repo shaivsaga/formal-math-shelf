@@ -1,0 +1,105 @@
+{
+  "claim_scope": "partial-family",
+  "type_comparison": "scoped exact return-time formula",
+  "verification_evidence": {
+    "target": "OeisA399658.a_eq_of_two_pow_order",
+    "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "fc_pin": "cf95275ab9c511809aadb90ee53855a2c9054188",
+    "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "declaration_axioms": {
+      "OeisA399658.a_eq_of_two_pow_order": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OeisA399658.return_time_upper_bound_of_prime_dvd": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OeisA399658.return_time_exists": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OeisA399658.return_time_bounds_of_two_pow_order": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OeisA399658.return_time_lower_bound_of_two_pow_order": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OeisA399658.orderOf_two_prime_pow_of_lift": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OeisA399658.orderOf_two_three_pow": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OeisA399658.a_three_pow": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OeisA399658.return_time_lower_bound_three_pow": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OeisA399658.orderOf_two_five_pow": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OeisA399658.a_five_pow": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "OeisA399658.return_time_lower_bound_five_pow": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "pp_all_sha256": "8fa5ed14c57ade603205ffe049cfc8599f506ce9e76cc24e22ab0ed55db27b51",
+    "profile": "scoped exact return-time formula",
+    "fc_statement_parity": false,
+    "fc_full_solve": false,
+    "definition_hashes": {
+      "OeisA399658.step": "f5bd8915b2bbf0d63914e19c91d0820724c7c15d5a9ec6c790eeeba11f3077f7",
+      "OeisA399658.state": "c3c06774c221e57cc3fc3f55a2eeabe5faf14d23bb3a311a705dbd809b516c46",
+      "OeisA399658.zeroTimes": "a3239d255c45a01d676ab457e6a687756d4291c58bba04ff52a629ad0ec9901e",
+      "OeisA399658.a": "db6715bea85259dccc040ca62cc06923710a2688b60a0218b44ba73134c1ef22"
+    }
+  },
+  "subjects": [
+    {
+      "path": "upstream/lean-toolchain",
+      "sha256": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b"
+    },
+    {
+      "path": "upstream/lake-manifest.json",
+      "sha256": "10d39659a7f19aa47b943cea514371bbd5722c87777579f01bd8a05e331ea626"
+    },
+    {
+      "path": "results/oeis-a399658/Solution.lean",
+      "sha256": "520167c3ab124f6253d81695267b81b03ed298502533aee51249aa5975bdc412"
+    },
+    {
+      "path": "upstream/FormalConjectures/OEIS/399658.lean",
+      "sha256": "fadaab0c97909794b9f382bf1d6c74627d054a9f715ff6f8c2ef45b568e311ae"
+    }
+  ]
+}

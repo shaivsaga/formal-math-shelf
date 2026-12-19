@@ -1,0 +1,120 @@
+{
+  "claim_scope": "partial-bound",
+  "type_comparison": "scoped central-band GCD bound",
+  "verification_evidence": {
+    "target": "Arxiv.«2612.11603».gcdCoprimeBand_two_pow_add_two_bounded",
+    "lean_version": "Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)",
+    "fc_pin": "cf95275ab9c511809aadb90ee53855a2c9054188",
+    "mathlib": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+    "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+    ],
+    "declaration_axioms": {
+      "Arxiv.«2612.11603».gcdCoprimeBand_two_pow_add_two_bounded": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Arxiv.«2612.11603».gcdCoprimeBand_two_pow_add_two_up_to_three": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Arxiv.«2612.11603».gcdCoprimeBand_two_pow_add_two_iff": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Arxiv.«2612.11603».gcdCoprimeBand_two_pow_add_two_of_first": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Arxiv.«2612.11603».gcdCoprimeBand_two_pow_add_two_of_minFac": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Arxiv.«2612.11603».gcdCoprimeBand_two_pow_add_two_of_prime": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Arxiv.«2612.11603».gcdCoprimeBand_two_pow_add_two_mod270": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Arxiv.«2612.11603».gcdCoprimeBand_two_pow_add_two_first_period": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Arxiv.«2612.11603».gcdCoprimeBand_two_pow_add_two_outside": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Arxiv.«2612.11603».gcdCoprimeBand_two_pow_add_two_of_digit_sum": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Arxiv.«2612.11603».gcdCoprimeBand_two_pow_add_two_exceptions": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Arxiv.«2612.11603».gcdCoprimeBand_two_pow_add_two_factorization": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Arxiv.«2612.11603».gcdCoprimeBand_two_pow_add_two_186": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Arxiv.«2612.11603».no_bounded_witness_mod54": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Arxiv.«2612.11603».no_bounded_witness_mod270": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "pp_all_sha256": "cb3407cdd1cbf1a9bc41a0684aa7eb7381c0d5b7f14f538af7180837bb326162",
+    "profile": "scoped central-band GCD bound",
+    "fc_statement_parity": false,
+    "fc_full_solve": false,
+    "definition_hashes": {
+      "Arxiv.«2612.11603».largestPrimePower": "52ac11d1aad727699d513603d1241bbbecb87d008b0c794c623a552c2c30887a",
+      "Arxiv.«2612.11603».distinguishedPrime": "70fedb44b6a6e2db2bbf0d463684cc0b484a122354084ff315fb4d960c409399",
+      "Arxiv.«2612.11603».soule": "acb7ab07f0c8c3d378e4165d98b3a7f26e23cdaa373cefdaf69a202c08baab9a",
+      "Arxiv.«2612.11603».gcdCoprimeBand": "1873485a70f00cfc7da50648baff35244e71d6cbcbe19129d30b88d8e9915541"
+    }
+  },
+  "subjects": [
+    {
+      "path": "upstream/lean-toolchain",
+      "sha256": "d5edba4e4b8faad9c1baeadb265716d20d03be4d1a2647dc5e35b0c0325bea7b"
+    },
+    {
+      "path": "upstream/lake-manifest.json",
+      "sha256": "10d39659a7f19aa47b943cea514371bbd5722c87777579f01bd8a05e331ea626"
+    },
+    {
+      "path": "results/chung-central-binomial-gcd/Solution.lean",
+      "sha256": "f2737303b6c23075a3a8b8cc6d2133f14196e06f4f389394e4757089281c486d"
+    },
+    {
+      "path": "upstream/FormalConjectures/Arxiv/2612.11603/CentralBinomialGcd.lean",
+      "sha256": "90ea835ebb7fed62a854dc191ba684065ccfc2950c6d9e13b309567753c1c5a4"
+    }
+  ]
+}

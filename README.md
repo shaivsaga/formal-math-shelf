@@ -1,0 +1,33 @@
+# Formal Math Shelf
+
+Four unrefereed results machine-checked in Lean `v4.34.1`, with Mathlib at `d13f23b723b8a846827a245b89c10fc7d3f11612`. The listed declarations use only `propext`, `Classical.choice`, and `Quot.sound`. The proofs contain no `sorry` or `native_decide`.
+
+## Catalogue
+
+The SHA-256 in each row identifies the headline theorem's fully printed `pp.all` type. Each receipt lists the complete set of audited declarations.
+
+| Result | Mathematical outcome | Verification evidence | Explicit non-claims and open remainder |
+| --- | --- | --- | --- |
+| [WOWII 422a](results/wowii-422a/README.md) | **record-improvement**. Connected counterexamples at 31 and 32, compared with the earlier order 63. | `WrittenOnTheWallII.GraphConjecture422a.conjecture422a`, `WrittenOnTheWallII.GraphConjecture422a.conjecture422a_order31`, and `WrittenOnTheWallII.GraphConjecture422a.conjecture422a_order32`. Standard axioms only. `4299f9e6dfdf231f1e4ecedc387b20b5d517a7a4977ca29c122a0c7613f179fa`. [Receipt](results/wowii-422a/RECEIPT.md) | Minimum counterexample order remains undetermined here. |
+| [WOWII 58](results/wowii-58/README.md) | **record-improvement**. Connected counterexamples at every order ≥ 26, adding 26–30 to the earlier family starting at 31. | `WrittenOnTheWallII.GraphConjecture58.conjecture58`, `WrittenOnTheWallII.GraphConjecture58.exists_counterexample_order_N`, and `WrittenOnTheWallII.GraphConjecture58.exists_counterexample_order_26`. Standard axioms only. `c334d963c52a5493850cff8b5f5875298c9516f7996c851945dda3861f1af706`. [Receipt](results/wowii-58/RECEIPT.md) | Minimum counterexample order remains undetermined here. |
+| [OEIS A399658](results/oeis-a399658/README.md) | **partial-family**. Exact return times for `2n + 1 = p^e` with full multiplicative order of 2 modulo `p^e`. The extension beyond the OEIS notes concerns `e ≥ 2`. | `OeisA399658.a_eq_of_two_pow_order`. Standard axioms only. `8fa5ed14c57ade603205ffe049cfc8599f506ce9e76cc24e22ab0ed55db27b51`. [Receipt](results/oeis-a399658/RECEIPT.md) | The general lower bound remains open. |
+| [Chung's central binomial GCD](results/chung-central-binomial-gcd/README.md) | **partial-bound**. The central-band GCD equals `4n · 3^t` with `0 ≤ t ≤ v₃(r)` for `n = 2^r + 2` and positive `r` divisible by six. Equality with `4n` holds through `r ≤ 2 · 3^44`. | `Arxiv.«2612.11603».gcdCoprimeBand_two_pow_add_two_bounded` and `Arxiv.«2612.11603».gcdCoprimeBand_two_pow_add_two_first_period`. Standard axioms only. `cb3407cdd1cbf1a9bc41a0684aa7eb7381c0d5b7f14f538af7180837bb326162`. [Receipt](results/chung-central-binomial-gcd/RECEIPT.md) | Chung's equality for all positive multiples of six remains open. |
+
+[Credit, prior art, and search coverage](lean-credit.md)
+
+## Replay
+
+Use Linux with Git, Elan, Python 3.9 or newer, and GNU coreutils. From the shelf root, clone the pinned Formal Conjectures checkout beside this repository and fetch the Mathlib cache. The pinned upstream manifest supplies the dependency revisions.
+
+```sh
+git clone https://github.com/google-deepmind/formal-conjectures.git ../formal-conjectures-replay
+git -C ../formal-conjectures-replay checkout --detach cf95275ab9c511809aadb90ee53855a2c9054188
+(cd ../formal-conjectures-replay && lake exe cache get)
+sha256sum -c SHA256SUMS.txt
+python3 replay.py ../formal-conjectures-replay
+python3 results/wowii-422a/witnesses.py --check
+```
+
+The replay accepts an existing cached checkout at the same revision. It runs each Lean invocation under a shared file lock with `lake env lean -j1 -M8192 -DwarningAsError=true`. It compiles the three graph dependencies and each selected solution in temporary directories, reproduces the type digests and the recorded definition digests, and checks the reported axioms. For a single result, append its directory name to the replay command.
+
+[Apache License 2.0](LICENSE) · [Upstream notice](NOTICE)
