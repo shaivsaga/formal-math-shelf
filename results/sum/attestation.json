@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "result": "sum",
+  "declarations": [
+    "AdditiveCombinatorics.odd_sumRep_iff",
+    "AdditiveCombinatorics.sumRep_eq_twice_add_diagonal"
+  ],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "lean_version": "v4.34.1",
+  "formal_conjectures_pin": "cf95275ab9c511809aadb90ee53855a2c9054188",
+  "mathlib_pin": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "source_sha256": "75fd029babcd2320d0b18fc58fdeda8dee3694cf78a79fed993d832aa0e7201f"
+}

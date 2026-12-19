@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "result": "list",
+  "declarations": [
+    "SimpleGraph.IsDegenerate.isKChoosable",
+    "SimpleGraph.exists_list_coloring_on_finset"
+  ],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "lean_version": "v4.34.1",
+  "formal_conjectures_pin": "cf95275ab9c511809aadb90ee53855a2c9054188",
+  "mathlib_pin": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "source_sha256": "71e24d44577933c6829e17b61e6638b935d4f4024b78a87a778ca342214ad556"
+}

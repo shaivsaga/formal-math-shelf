@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "result": "local_irregular",
+  "declarations": [
+    "Arxiv.\u00ab2603.13178\u00bb.tlir_le_two_complete_multipartite"
+  ],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "lean_version": "v4.34.1",
+  "formal_conjectures_pin": "cf95275ab9c511809aadb90ee53855a2c9054188",
+  "mathlib_pin": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "source_sha256": "5b2c1727746f15c906cc1a9e471a190890c756beb52cdfc2db26db782953f0c1"
+}

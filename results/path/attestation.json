@@ -1,0 +1,20 @@
+{
+  "status": "PASS",
+  "result": "path",
+  "declarations": [
+    "SimpleGraph.pathCoverNumber_eq_one_iff",
+    "SimpleGraph.isPathCover_singletons",
+    "SimpleGraph.exists_min_pathCover",
+    "SimpleGraph.pathCoverNumber_le",
+    "SimpleGraph.pathCoverNumber_pos"
+  ],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "lean_version": "v4.34.1",
+  "formal_conjectures_pin": "cf95275ab9c511809aadb90ee53855a2c9054188",
+  "mathlib_pin": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "source_sha256": "23330812d3477ec6d23feacb15a84b4db4d9048872d1a9e4693e536083a2955e"
+}

@@ -1,0 +1,24 @@
+{
+  "status": "PASS",
+  "result": "judicious",
+  "declarations": [
+    "Arxiv.\u00ab2611.13660\u00bb.bollobas_thomason_degree_squares",
+    "Arxiv.\u00ab2611.13660\u00bb.judicious_second_moment",
+    "Arxiv.\u00ab2611.13660\u00bb.judicious_cantelli_bound",
+    "Arxiv.\u00ab2611.13660\u00bb.sum_inter_eq_sum_sq_degree",
+    "Arxiv.\u00ab2611.13660\u00bb.judicious_degree_bound",
+    "Arxiv.\u00ab2611.13660\u00bb.judicious_coverage",
+    "Arxiv.\u00ab2611.13660\u00bb.bollobas_thomason_sparse",
+    "Arxiv.\u00ab2611.13660\u00bb.bollobas_thomason_max_degree",
+    "Arxiv.\u00ab2611.13660\u00bb.bollobas_thomason_intersecting_pairs"
+  ],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "lean_version": "v4.34.1",
+  "formal_conjectures_pin": "cf95275ab9c511809aadb90ee53855a2c9054188",
+  "mathlib_pin": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "source_sha256": "8ad28c43d1aabdf4d01759de9181b736d81bc24bf9e6d448760c88295940f2dd"
+}

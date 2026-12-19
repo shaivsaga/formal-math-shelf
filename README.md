@@ -1,10 +1,10 @@
 # Formal Math Shelf
 
-Ten unrefereed results machine-checked in Lean `v4.34.1`, with Mathlib at `d13f23b723b8a846827a245b89c10fc7d3f11612`. All ten results are machine-checked on Lean `v4.34.1` at `cf95275ab9c511809aadb90ee53855a2c9054188`, with Mathlib at `d13f23b723b8a846827a245b89c10fc7d3f11612`. The listed declarations use only `propext`, `Classical.choice`, and `Quot.sound`. They are unrefereed, single-kernel verified results. Triple-kernel Palomar registration is pending and separate. The proofs contain no `sorry` or `native_decide`.
+Nineteen unrefereed results machine-checked in Lean `v4.34.1`, with Mathlib at `d13f23b723b8a846827a245b89c10fc7d3f11612`. All ten results are machine-checked on Lean `v4.34.1` at `cf95275ab9c511809aadb90ee53855a2c9054188`, with Mathlib at `d13f23b723b8a846827a245b89c10fc7d3f11612`. The listed declarations use only `propext`, `Classical.choice`, and `Quot.sound`. They are unrefereed, single-kernel verified results. Triple-kernel Palomar registration is pending and separate. The proofs contain no `sorry` or `native_decide`.
 
 ## Catalogue
 
-Zenodo Concept DOI badge: `[![DOI](https://zenodo.org/badge/DOI/CONCEPT-DOI.svg)](https://doi.org/CONCEPT-DOI)`
+Zenodo Concept DOI badge: `[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25416057.svg)](https://doi.org/10.5281/zenodo.25416057)`
 
 
 The SHA-256 in each row identifies the headline theorem's fully printed `pp.all` type. Each receipt lists the complete set of audited declarations.
@@ -21,6 +21,12 @@ The SHA-256 in each row identifies the headline theorem's fully printed `pp.all`
 | [WOWII 103](results/wowii-103/README.md) | **exact-minimum**. `IsLeast` proves the exact minimum counterexample order is 11, with all-order validity for gap at least 2. | `WrittenOnTheWallII.GraphConjecture103.conjecture103`. Standard axioms only. `1416bb6c6be68ed0aa9866220b0a3664ab129d56aa402528ea48ddf648aba416`. [Receipt](results/wowii-103/RECEIPT.md) | Credits the known 11-vertex UHD witness. No broader classification is claimed. |
 | [Monomial Cayley graphs](results/monomial-cayley-graphs/README.md) | **new-bound**. Four colors for a unit generator of minimal-polynomial degree at most 17. | `Arxiv.«2610.09474».chromaticNumber_le_four_of_natDegree_le_17`. Standard axioms only. `ae57145195b3ae40127513be6698b59c5dd2ef558d55de2afeda91aeb4f2d38b`. [Receipt](results/monomial-cayley-graphs/RECEIPT.md) | Davidson's degree-8 theorem is the comparison. Conjecture 4.7 and the 3-color conjecture remain open. |
 | [Factorial separation](results/factorial-separation/README.md) | **new-bound**. A ninefold factorial gap exceeds `n²` for `n ≥ 8` when `256 ∣ k`. | `Arxiv.«2610.25661».quadratic_gap_256_dvd`. Standard axioms only. `935e967e075a8a1faa9af6f6dffb9ed3e75bd395e86aede903ea3624c06e6a94`. [Receipt](results/factorial-separation/RECEIPT.md) | General separation remains open. |
+
+## v0.3.0 staged additions
+
+The following PASS-graded standalone packets are staged for operator review. They preserve explicit limitations and carry no priority claim.
+
+[Degenerate graph coloring](results/deg/README.md) · [Fractional independence bound](results/frac/README.md) · [Finite list identity](results/list/README.md) · [Path graph result](results/path/README.md) · [Additive representation identity](results/sum/README.md) · [Quantitative Morse–Hedlund](results/morse/README.md) · [D-chromatic index bound](results/diamond/README.md) · [Sparse judicious partitions](results/judicious/README.md) · [Locally irregular total coloring](results/local_irregular/README.md)
 
 [Credit, prior art, and search coverage](lean-credit.md)
 

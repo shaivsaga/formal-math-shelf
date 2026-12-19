@@ -5,12 +5,12 @@ authors:
   - family-names: Pattung
     given-names: Markus
     affiliation: shaivsaga
-version: 0.2.0
+version: 0.3.0
 date-released: 2026-12-20
 license: Apache-2.0
 repository-code: https://github.com/shaivsaga/formal-math-shelf
 abstract: >-
-  Ten unrefereed mathematical results machine-checked with Lean 4.34.1,
+  Nineteen unrefereed mathematical results machine-checked with Lean 4.34.1,
   spanning graph theory, number theory, and combinatorics.
 keywords:
   - Lean 4

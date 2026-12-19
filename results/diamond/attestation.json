@@ -1,0 +1,16 @@
+{
+  "status": "PASS",
+  "result": "diamond",
+  "declarations": [
+    "Arxiv.\u00ab2606.06831\u00bb.d_chromatic_index_le_order_add_two"
+  ],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "lean_version": "v4.34.1",
+  "formal_conjectures_pin": "cf95275ab9c511809aadb90ee53855a2c9054188",
+  "mathlib_pin": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "source_sha256": "2c3e0d5873039dc007cdd90539a958654beab2d15cbf633af9d586f49ba98af8"
+}

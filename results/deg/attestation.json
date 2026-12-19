@@ -1,0 +1,17 @@
+{
+  "status": "PASS",
+  "result": "deg",
+  "declarations": [
+    "SimpleGraph.IsDegenerate.colorable",
+    "SimpleGraph.exists_coloring_on_finset_of_isDegenerate"
+  ],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "lean_version": "v4.34.1",
+  "formal_conjectures_pin": "cf95275ab9c511809aadb90ee53855a2c9054188",
+  "mathlib_pin": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "source_sha256": "d7d1ba139ac6b27d9a5209e5b2c049ec605ca3d87ce047b10994d3a0f0713bf8"
+}

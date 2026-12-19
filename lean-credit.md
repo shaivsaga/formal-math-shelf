@@ -27,3 +27,7 @@ A raw GitHub request for Open Math Agents was rate-limited. The review used the 
 | Factorial separation | Credit the Formal Conjectures Authors for the applicable definitions. Credit Valmir Krasniqi for the related problem, Kevin Buehler for the finite verification record, and TheMathTurtle for the related general Lean comparison. | The staged theorem proves a quadratic gap for all `n ≥ 8` when `256 ∣ k`. It does not establish general separation or the stronger linear claim. |
 
 The added audits used bounded searches and did not independently replay external proofs. They can miss renamed work, unindexed discussions, unpublished results, and proofs in other languages. The comparison statements are limited to the declarations and scopes recorded in each receipt.
+
+## v0.3.0 additions
+
+Nine PASS-graded standalone packets were staged from cleared local receipts. Their individual files state the checked declarations and explicit non-claims. No priority claim is made.

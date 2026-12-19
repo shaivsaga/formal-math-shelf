@@ -1,0 +1,21 @@
+{
+  "status": "PASS",
+  "result": "frac",
+  "declarations": [
+    "SimpleGraph.fractionalAlpha_eq_half_of_isRegularOfDegree",
+    "SimpleGraph.sum_le_fractionalAlpha",
+    "SimpleGraph.fractionalAlpha_le_iff",
+    "SimpleGraph.fractionalAlpha_le_card",
+    "SimpleGraph.half_card_le_fractionalAlpha",
+    "SimpleGraph.IsRegularOfDegree.sum_le_half_card_of_adj"
+  ],
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "lean_version": "v4.34.1",
+  "formal_conjectures_pin": "cf95275ab9c511809aadb90ee53855a2c9054188",
+  "mathlib_pin": "d13f23b723b8a846827a245b89c10fc7d3f11612",
+  "source_sha256": "9fb018da39a93b407d0931423ef0da39a528a35732482deed6ded3c07746abe5"
+}
