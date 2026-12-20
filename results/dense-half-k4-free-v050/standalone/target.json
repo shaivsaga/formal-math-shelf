@@ -1,0 +1,15 @@
+{
+  "target": "Arxiv.\u00ab2611.07082\u00bb.k4_free_balanced_bipartition_0671",
+  "imports": [
+    "Mathlib.Combinatorics.SimpleGraph.Extremal.Turan",
+    "Mathlib.Algebra.BigOperators.Ring.Finset",
+    "Mathlib.Algebra.Order.Archimedean.Real.Basic",
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.Tactic.Ring",
+    "Mathlib.Tactic.NormNum",
+    "Mathlib.Tactic.Positivity",
+    "Mathlib.Tactic.FieldSimp",
+    "Mathlib.Basic.Real.Basic",
+    "Mathlib.Tactic"
+  ]
+}
