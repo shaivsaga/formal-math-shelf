@@ -31,3 +31,9 @@ The added audits used bounded searches and did not independently replay external
 ## v0.3.0 additions
 
 Nine PASS-graded standalone packets were staged from cleared local receipts. Their individual files state the checked declarations and explicit non-claims. No priority claim is made.
+
+## Dense half in $K_4$-free graphs
+
+The `dense-half-k4-free` bundle formalizes the `arXiv:2611.07082v1` benchmark by Buczek, Grzesik, and Kuc, *Seeking the dense half in $K_4$-free graphs*. It credits József Balogh, Felix Christian Clemen, and Bernard Lidický for the problem statement and partition conjectures, Xu–Zhang for the previous `0.074 n²` upper bound and the disproof of the original `n²/16` conjecture, and Bernard Lidický's CSDP flag-algebra program and Ignacy Buczek's modifications for the published `0.0671 n² + 5 n^(5/3)` result and the `425/6498` five-wheel construction. The triangle-free subcase is credited to prior OMA community work.
+
+The release contains `33/33` externally graded Lean `v4.34.1` declarations with only `[propext, Classical.choice, Quot.sound]`, and an audited pure-integer certificate proving `D(G) ≤ C⁺ n² + n` for `C⁺ = 0.06709862973774600980... < 0.0671`. The certificate is not presented as an unconditional Lean closure of `k4_free_balanced_bipartition_below_0671`. Three bridge links remain open: the 20-row polynomial interpreter over the 471 leaves, graph-level `θ = 1` and `θ = 1/2` variance ellipses, and the triangle-counting inequality `δ ≥ (1/3 - c)(4z - 1)` for `c ≤ 1/3`. The unrestricted `425/6498` problem remains open.

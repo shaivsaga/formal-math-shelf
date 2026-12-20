@@ -1,0 +1,335 @@
+{
+  "status": "EXACT_RATIONAL_UPPER_AND_ISOLATED_SCALAR_FLOOR",
+  "claim": "D(G) <= C n^2 + n for finite K4-free graphs, via the accompanying graph reduction",
+  "C_decimal": "0.067098629737746009803239156131623043189237364878660144933366052327035560033",
+  "C": "67098629737746009803239156131623043189237364878660144933366052327035560033/1000000000000000000000000000000000000000000000000000000000000000000000000000",
+  "C_numerator": "67098629737746009803239156131623043189237364878660144933366052327035560033",
+  "C_denominator": "1000000000000000000000000000000000000000000000000000000000000000000000000000",
+  "graph_audit": "AUDIT_PASS_ZERO_VIOLATIONS",
+  "audit_file": "r5_audit_relaxation.json",
+  "graphs": 24000,
+  "independent_checker": "r5_standalone.py",
+  "graph_argument": "r5_lean_spec.md",
+  "original_verifier_sha256": "faab04fa14d146235bb494083ff1ba11bc3fcd7ca3fe9179cae0fcb06fd5c178",
+  "floor": {
+    "lower": "0.067098629737746009803239156131623043189237364878660144933366052327035560032",
+    "upper": "0.067098629737746009803239156131623043189237364878660144933366052327035560033",
+    "width": "1/1000000000000000000000000000000000000000000000000000000000000000000000000000",
+    "where": "strict scalar relaxation, graph realization not asserted",
+    "proof": "r5_floor_proof.md",
+    "verification": "r5_simple_floor.json"
+  },
+  "comparisons": {
+    "1/12": {
+      "reference_minus_C": "48704110786761970590282531605130870432287905364019565199901843018893319901/3000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "enclosure": [
+        "0.016234703595587323530094",
+        "0.016234703595587323530095"
+      ]
+    },
+    "2/27": {
+      "reference_minus_C": "188336997080857735312542784446177833890591148276176086799116587170039879109/27000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "enclosure": [
+        "0.006975444336328064270834",
+        "0.006975444336328064270835"
+      ]
+    },
+    "671/10000": {
+      "reference_minus_C": "1370262253990196760843868376956810762635121339855066633947672964439967/1000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "enclosure": [
+        "0.000001370262253990196760",
+        "0.000001370262253990196761"
+      ]
+    },
+    "67099/1000000": {
+      "reference_minus_C": "370262253990196760843868376956810762635121339855066633947672964439967/1000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "enclosure": [
+        "0.000000370262253990196760",
+        "0.000000370262253990196761"
+      ]
+    },
+    "425/6498": {
+      "reference_minus_C": "-5503448017936785850724018271643267321832198490766810888506304010538534547217/3249000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "enclosure": [
+        "-0.001693889817770632764151",
+        "-0.001693889817770632764150"
+      ]
+    }
+  },
+  "forests": [
+    {
+      "status": "BYTE_EXACT_ROUND_TRIP",
+      "raw": "r5_simple_exterior.json",
+      "packed": "r5_small_tree.json",
+      "raw_bytes": 8782,
+      "packed_bytes": 8540,
+      "leaves": 471,
+      "mixed": 300,
+      "depth": 39,
+      "distinct_records": 250,
+      "unique_splits": 466,
+      "tokens": 936,
+      "expanded_sha256": "d604e7ae69b8d62e71e8a070b34f5853eb4e9d47222945d065a08d4ecef1c2e5",
+      "packed_sha256": "684f5deb8871b4136153b1c2a1f4dbf77457132e886c76d54a559ef012ba1f11",
+      "definition": "reduced",
+      "coefficient": "0.067098629737746009803239156131623043189237364878660144933366052327035560033",
+      "row_cost": "0.06709862973774",
+      "local_count": 4,
+      "by_type": {
+        "0": 120,
+        "1": 136,
+        "2": 114,
+        "3": 101
+      },
+      "max_degree": 22,
+      "coefficient_entries": 487327,
+      "polynomial_checks": 2605,
+      "strict_receipt": "r5_simple_local.json",
+      "independent_receipt": "r5_simple_standalone.json",
+      "floor_receipt": "r5_simple_floor.json"
+    },
+    {
+      "status": "BYTE_EXACT_ROUND_TRIP",
+      "raw": "r5_min_exterior.json",
+      "packed": "r5_compact_tree.json",
+      "raw_bytes": 7916,
+      "packed_bytes": 6460,
+      "leaves": 471,
+      "mixed": 200,
+      "depth": 39,
+      "distinct_records": 149,
+      "unique_splits": 464,
+      "tokens": 932,
+      "expanded_sha256": "735072654558e43402f29be592f1b86f2a41335005fc7204f776316e26623c4d",
+      "packed_sha256": "79edb750e90edc47d6a192ba45ea9021be24a99158b34c84ac20358be59b5eef",
+      "definition": "compact",
+      "coefficient": "0.067098629737746009803239156131623043189237364878660144933366052327035560033",
+      "row_cost": "0.06709862973774",
+      "local_count": 4,
+      "by_type": {
+        "0": 120,
+        "1": 136,
+        "2": 114,
+        "3": 101
+      },
+      "max_degree": 22,
+      "coefficient_entries": 686965,
+      "polynomial_checks": 2700,
+      "strict_receipt": "r5_min_local.json",
+      "independent_receipt": "r5_standalone_tree.json",
+      "floor_receipt": "r5_min_floor.json"
+    },
+    {
+      "status": "BYTE_EXACT_ROUND_TRIP",
+      "raw": "r5_simple_direct.json",
+      "packed": "r5_small_direct.json",
+      "raw_bytes": 9995,
+      "packed_bytes": 8504,
+      "leaves": 534,
+      "mixed": 361,
+      "depth": 51,
+      "distinct_records": 250,
+      "unique_splits": 528,
+      "tokens": 1060,
+      "expanded_sha256": "d69d20ad8eae9ae02c8327082a915c072d0ea2b81ca5009538c9f49efc7092f1",
+      "packed_sha256": "134ad3894242a829b925cb89d317251bbfe6d5c4efbbf254327a80cc939e1eba",
+      "definition": "reducedDirect",
+      "coefficient": "0.06709863",
+      "row_cost": "0.06709863",
+      "local_count": 0,
+      "by_type": {
+        "0": 120,
+        "1": 136,
+        "2": 144,
+        "3": 134
+      },
+      "max_degree": 22,
+      "coefficient_entries": 516173,
+      "polynomial_checks": 3056,
+      "strict_receipt": "r5_simple_direct_strict.json",
+      "independent_receipt": "r5_simple_direct_standalone.json",
+      "original_receipt": "r5_simple_direct_vanilla.json"
+    },
+    {
+      "status": "BYTE_EXACT_ROUND_TRIP",
+      "raw": "r5_min_direct.json",
+      "packed": "r5_compact_direct.json",
+      "raw_bytes": 9135,
+      "packed_bytes": 6433,
+      "leaves": 534,
+      "mixed": 261,
+      "depth": 51,
+      "distinct_records": 149,
+      "unique_splits": 526,
+      "tokens": 1056,
+      "expanded_sha256": "a2fc3a50b4ce7df9214d272ad532bd5a1483326f177476b9cb081791354d722a",
+      "packed_sha256": "ef43834e1d03bb326f2429f1db269f161361c8999a2e9036c817b957f67e97a6",
+      "definition": "direct",
+      "coefficient": "0.06709863",
+      "row_cost": "0.06709863",
+      "local_count": 0,
+      "by_type": {
+        "0": 120,
+        "1": 136,
+        "2": 144,
+        "3": 134
+      },
+      "max_degree": 22,
+      "coefficient_entries": 716101,
+      "polynomial_checks": 3150,
+      "strict_receipt": "r5_min_direct_strict.json",
+      "independent_receipt": "r5_standalone_direct.json",
+      "original_receipt": "r5_min_direct_vanilla.json"
+    },
+    {
+      "status": "BYTE_EXACT_ROUND_TRIP",
+      "raw": "r5_min_native.json",
+      "packed": "r5_compact_native.json",
+      "raw_bytes": 160934,
+      "packed_bytes": 40183,
+      "leaves": 8342,
+      "mixed": 7867,
+      "depth": 490,
+      "distinct_records": 163,
+      "unique_splits": 5861,
+      "tokens": 11726,
+      "expanded_sha256": "8713bf0cd6f1cb7a3211164bef027884ba285ae13d1c389d95e9876844c7aa13",
+      "packed_sha256": "d418843c5ae8a4e938e1d08c5bc72cb6d3a432ec13d3adf4101a31b0abbd2d55",
+      "definition": "full",
+      "coefficient": "0.067098629737746009803239156131623043189237364878660144933366052327035560033",
+      "row_cost": "0.067098629737746009803239156131623043189237364878660144933366052327035560033",
+      "local_count": 0,
+      "by_type": {
+        "0": 120,
+        "1": 136,
+        "2": 4151,
+        "3": 3935
+      },
+      "max_degree": 22,
+      "coefficient_entries": 4625457,
+      "polynomial_checks": 57304,
+      "strict_receipt": "r5_min_native_strict.json",
+      "independent_receipt": "r5_standalone_native.json",
+      "original_receipt": "r5_min_native_vanilla.json"
+    }
+  ],
+  "minimum_by_pruning": [
+    {
+      "source": "r5_compact_exterior.json",
+      "output": "r5_min_exterior.json",
+      "initial": 486,
+      "final": 471,
+      "merges": 15,
+      "final_siblings": 82,
+      "receipt": "r5_prune_exterior.json"
+    },
+    {
+      "source": "r5_lean_direct.json",
+      "output": "r5_min_direct.json",
+      "initial": 549,
+      "final": 534,
+      "merges": 15,
+      "final_siblings": 88,
+      "receipt": "r5_prune_direct.json"
+    },
+    {
+      "source": "r5_tree.json",
+      "output": "r5_min_native.json",
+      "initial": 10051,
+      "final": 8342,
+      "merges": 1709,
+      "final_siblings": 1215,
+      "receipt": "r5_prune_native.json"
+    }
+  ],
+  "minimum_scope": "fixed splits, all original ordered row pairs and integer grid codes, optional fixed box",
+  "search": {
+    "engine": "r4_casework",
+    "measured_trials": 27,
+    "depth_limit": 72,
+    "grid": "1e-9",
+    "last_depth_failure": "0.06709863",
+    "first_tree": "0.067098631",
+    "validated_examples": [
+      {
+        "C": "0.0700",
+        "tree": "r5_tree_00700.json",
+        "verification": "r5_upper_0700.json",
+        "sha256": "0bc2e58529eff87a8df0d33ca5361dec6cf9098621fab37b2c3cb2d89dd92212",
+        "leaves": 105,
+        "mixed": 12,
+        "depth": 10,
+        "degree": 22
+      },
+      {
+        "C": "0.0675",
+        "tree": "r5_tree_00675.json",
+        "verification": "r5_upper_0675.json",
+        "sha256": "10437b90d46e1e251e611bda02c38909a3ca7af2094489250c7f8820be24e8b3",
+        "leaves": 564,
+        "mixed": 164,
+        "depth": 18,
+        "degree": 22
+      },
+      {
+        "C": "0.0671",
+        "tree": "r5_tree_00671.json",
+        "verification": "r5_upper_0671.json",
+        "sha256": "f9c481437f2b0534b846aa72e6e6f5d030b3a9d851b72dc0bf9843450236e9ad",
+        "leaves": 1981,
+        "mixed": 789,
+        "depth": 35,
+        "degree": 22
+      },
+      {
+        "C": "0.067099",
+        "tree": "r4_tree.json",
+        "verification": "r5_upper_067099.json",
+        "sha256": "077193f12a49151387c097918117d42dc2b1521aaf898823f6d9f6cbe523e1d1",
+        "leaves": 4359,
+        "mixed": 1179,
+        "depth": 41,
+        "degree": 22
+      },
+      {
+        "C": "0.06709864",
+        "tree": "r5_tree_06709864.json",
+        "verification": "r5_upper_06709864.json",
+        "sha256": "c7f796ddd3a900df97b87b75804fee80840d63d2a82e703e5264710cbd695e3f",
+        "leaves": 51262,
+        "mixed": 9895,
+        "depth": 60,
+        "degree": 22
+      },
+      {
+        "C": "0.06709863",
+        "tree": "r5_tree_06709863.json",
+        "verification": "r5_upper_06709863.json",
+        "sha256": "a25ce078465bb07f43028a1b9ebfd08d143eb2c65a7450805194bd49774496fe",
+        "leaves": 2003,
+        "mixed": 1218,
+        "depth": 40,
+        "degree": 22
+      },
+      {
+        "C": "0.067098629738",
+        "tree": "r5_tree_067098629738.json",
+        "verification": "r5_upper_067098629738.json",
+        "sha256": "e668ed99dd8d9a24ff40bfd2f828ac6f72806b02d259c6c6abe8668ee9b76a04",
+        "leaves": 78307,
+        "mixed": 77522,
+        "depth": 78,
+        "degree": 22
+      }
+    ]
+  },
+  "lean": {
+    "theorems": 77,
+    "trees": 5,
+    "verification": "r5_lean_axioms_full.json",
+    "graph_theorem_formalized": false,
+    "external_grader_run": false
+  },
+  "timing_file": "r5_timings.tsv",
+  "peak_single_process_rss_KiB": 1108232
+}

@@ -1,6 +1,6 @@
 # Formal Math Shelf
 
-Nineteen unrefereed results machine-checked in Lean `v4.34.1`, with Mathlib at `d13f23b723b8a846827a245b89c10fc7d3f11612`. All ten results are machine-checked on Lean `v4.34.1` at `cf95275ab9c511809aadb90ee53855a2c9054188`, with Mathlib at `d13f23b723b8a846827a245b89c10fc7d3f11612`. The listed declarations use only `propext`, `Classical.choice`, and `Quot.sound`. They are unrefereed, single-kernel verified results. Triple-kernel Palomar registration is pending and separate. The proofs contain no `sorry` or `native_decide`.
+Twenty unrefereed results machine-checked in Lean `v4.34.1`, with Mathlib at `d13f23b723b8a846827a245b89c10fc7d3f11612`. The catalogue combines the original results with the staged PASS-graded packets and the Game 7 `dense-half-k4-free` bundle. The listed declarations use only `propext`, `Classical.choice`, and `Quot.sound`. They are unrefereed, single-kernel verified results. Triple-kernel Palomar registration is pending and separate. The proofs contain no `sorry` or `native_decide`.
 
 ## Catalogue
 
@@ -21,6 +21,8 @@ The SHA-256 in each row identifies the headline theorem's fully printed `pp.all`
 | [WOWII 103](results/wowii-103/README.md) | **exact-minimum**. `IsLeast` proves the exact minimum counterexample order is 11, with all-order validity for gap at least 2. | `WrittenOnTheWallII.GraphConjecture103.conjecture103`. Standard axioms only. `1416bb6c6be68ed0aa9866220b0a3664ab129d56aa402528ea48ddf648aba416`. [Receipt](results/wowii-103/RECEIPT.md) | Credits the known 11-vertex UHD witness. No broader classification is claimed. |
 | [Monomial Cayley graphs](results/monomial-cayley-graphs/README.md) | **new-bound**. Four colors for a unit generator of minimal-polynomial degree at most 17. | `Arxiv.«2610.09474».chromaticNumber_le_four_of_natDegree_le_17`. Standard axioms only. `ae57145195b3ae40127513be6698b59c5dd2ef558d55de2afeda91aeb4f2d38b`. [Receipt](results/monomial-cayley-graphs/RECEIPT.md) | Davidson's degree-8 theorem is the comparison. Conjecture 4.7 and the 3-color conjecture remain open. |
 | [Factorial separation](results/factorial-separation/README.md) | **new-bound**. A ninefold factorial gap exceeds `n²` for `n ≥ 8` when `256 ∣ k`. | `Arxiv.«2610.25661».quadratic_gap_256_dvd`. Standard axioms only. `935e967e075a8a1faa9af6f6dffb9ed3e75bd395e86aede903ea3624c06e6a94`. [Receipt](results/factorial-separation/RECEIPT.md) | General separation remains open. |
+
+| [Dense half in $K_4$-free graphs](results/dense-half-k4-free/RECEIPT.md) | **audited bound**. `33` Lean `v4.34.1` theorems plus an audited pure-integer certificate with `C⁺ < 0.0671`; 3 bridge links remain open. | `arXiv:2611.07082`; standard axioms `[propext, Classical.choice, Quot.sound]`; [receipt](results/dense-half-k4-free/RECEIPT.md). Concept DOI [10.5281/zenodo.25416057](https://doi.org/10.5281/zenodo.25416057), prior versions [v0.2.0](https://doi.org/10.5281/zenodo.25416058) and [v0.3.0](https://doi.org/10.5281/zenodo.25416348). | The three Lean bridge links to the audited `C⁺` certificate remain open; unrestricted `425/6498` remains open. |
 
 ## v0.3.0 staged additions
 
