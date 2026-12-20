@@ -6,6 +6,11 @@ authors:
     given-names: Markus
     affiliation: shaivsaga
 version: 0.5.0
+doi: 10.5281/zenodo.25446410
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25416057
+    description: Zenodo Concept DOI
 date-released: 2026-12-20
 license: Apache-2.0
 repository-code: https://github.com/shaivsaga/formal-math-shelf
