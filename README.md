@@ -1,11 +1,31 @@
 # Formal Math Shelf
 
-Twenty unrefereed results machine-checked in Lean `v4.34.1`, with Mathlib at `d13f23b723b8a846827a245b89c10fc7d3f11612`. The catalogue combines the original results with the staged PASS-graded packets and the Game 7 `dense-half-k4-free` bundle. The listed declarations use only `propext`, `Classical.choice`, and `Quot.sound`. They are unrefereed, single-kernel verified results. Triple-kernel Palomar registration is pending and separate. The proofs contain no `sorry` or `native_decide`.
+Unrefereed mathematics checked in Lean `v4.34.1` with Mathlib at `d13f23b723b8a846827a245b89c10fc7d3f11612`. [Zenodo Concept DOI](https://doi.org/10.5281/zenodo.25416057)
 
-## Catalogue
+## v0.6.0 · Ruzsa numbers · 2026-12-21
 
-Zenodo Concept DOI badge: `[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25416057.svg)](https://doi.org/10.5281/zenodo.25416057)`
+[Four standalone Lean bundles](results/ruzsa-numbers-bounds-and-certs/README.md) · [Grading and replay receipt](results/ruzsa-numbers-bounds-and-certs/RECEIPT.md)
 
+| Lean result | Coverage |
+| --- | --- |
+| Exact Rₘ = 6 | 149 base-32 certificates across 72 selected moduli from 46 to 133. Of these, 48 have multiple extremal cardinalities and 17 extend beyond the table in [arXiv:2606.11069](https://arxiv.org/abs/2606.11069). |
+| Uniform cap | Rₘ ≤ 192 for every natural m including zero, with gap and parity estimates. |
+| Normalized largest gap | Limsup at most 1/5 for bases of cap at most 7, with an explicit finite threshold and modulus comparison. |
+| Finite cap | Rₘ ≤ 144 through 100,000 by a seven-prime ladder. The universal parity corollary assumes a global cap of 144. |
+
+### Empirical receipt summaries only
+
+[Separate computational evidence](results/ruzsa-numbers-bounds-and-certs/empirical/README.md) reports 1,736,680,877,282 Ruzsa evaluations and zero higher-chain collisions through `n ≤ 10^28` for SquareRootsOfUnityChains. The latter is computational negative evidence only. Neither summary contributes a proof. No raw sweep data is included.
+
+### Scope and prior bounds
+
+These unrefereed Lean `v4.34.1` results have single-kernel verification and independent `leanchecker` replay. The graded targets use only `propext`, `Classical.choice` and `Quot.sound`. Palomar triple-kernel verification is separate. C++20/`__int128` computations count only as empirical evidence.
+
+The Lean bound of 192 matches Ding–Zhao (2024). The finite 144 theorem covers `m ≤ 100,000`. Ding–Sun–Zhao’s July 2026 preprint [arXiv:2607.06167](https://arxiv.org/abs/2607.06167) already proves **Rₘ ≤ 128 for every positive m**. Neither formalized upper bound is a new mathematical record.
+
+All three asymptotic conjectures in `FormalConjectures/Arxiv/2606.11069/RuzsaNumbers.lean` remain **OPEN** — `extremalSets_different_card`, `extremalSets_largestGap_small` and `extremalSets_even_proportion`. In `SquareRootsOfUnityChains.lean`, `card_A_le_three` remains **OPEN**. No asymptotic conjecture is resolved here.
+
+## Earlier catalogue
 
 The SHA-256 in each row identifies the headline theorem's fully printed `pp.all` type. Each receipt lists the complete set of audited declarations.
 
@@ -34,6 +54,8 @@ The following PASS-graded standalone packets are staged for operator review. The
 [Credit, prior art, and search coverage](lean-credit.md)
 
 ## Replay
+
+The following replay instructions apply to the earlier catalogue. For v0.6.0 see the [standalone receipt](results/ruzsa-numbers-bounds-and-certs/RECEIPT.md).
 
 Use Linux with Git, Elan, Python 3.9 or newer, and GNU coreutils. From the shelf root, clone the pinned Formal Conjectures checkout beside this repository and fetch the Mathlib cache. The pinned upstream manifest supplies the dependency revisions.
 

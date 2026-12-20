@@ -1,0 +1,30 @@
+{
+  "target": "Arxiv.\u00ab2606.11069\u00bb.ruzsa_structural_bounds_round2",
+  "path": "FormalConjectures/Arxiv/2606.11069/RuzsaNumbers.lean",
+  "upstream_sha256": "1dfdc831399794fde0d3a48e8248910835479fb273343167da41e0cf068dba56",
+  "reference_mode": "standalone",
+  "imports": [
+    "Mathlib.Data.Finset.Prod",
+    "Mathlib.Data.Finset.Lattice.Fold",
+    "Mathlib.Basic.Real.Basic",
+    "Mathlib.Analysis.Real.Sqrt",
+    "Mathlib.Order.Lattice.Nat",
+    "Mathlib.Algebra.Ring.Parity",
+    "Mathlib.Data.Nat.ModEq",
+    "Mathlib.Algebra.Order.BigOperators.Group.Finset",
+    "Mathlib.Algebra.Order.Chebyshev",
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.Tactic.Ring",
+    "Mathlib.Tactic.FieldSimp",
+    "Mathlib.Tactic.Positivity"
+  ],
+  "defs": [
+    "Arxiv.\u00ab2606.11069\u00bb.sigma",
+    "Arxiv.\u00ab2606.11069\u00bb.IsBounded",
+    "Arxiv.\u00ab2606.11069\u00bb.ruzsaNumber",
+    "Arxiv.\u00ab2606.11069\u00bb.extremalSets",
+    "Arxiv.\u00ab2606.11069\u00bb.gap",
+    "Arxiv.\u00ab2606.11069\u00bb.largestGap",
+    "Arxiv.\u00ab2606.11069\u00bb.evenProportion"
+  ]
+}

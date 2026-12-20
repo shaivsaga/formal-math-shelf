@@ -5,19 +5,16 @@ authors:
   - family-names: Pattung
     given-names: Markus
     affiliation: shaivsaga
-version: 0.5.0
-doi: 10.5281/zenodo.25446410
+version: 0.6.0
 identifiers:
   - type: doi
     value: 10.5281/zenodo.25416057
     description: Zenodo Concept DOI
-date-released: 2026-12-20
+date-released: 2026-12-21
 license: Apache-2.0
 repository-code: https://github.com/shaivsaga/formal-math-shelf
 abstract: >-
-  Twenty-one unrefereed mathematical results machine-checked with Lean 4.34.1,
-  including the unconditional Lean v4.34.1 proof of balanced bipartition of
-  K4-free graphs strictly below 0.0671 (arXiv:2611.07082, grader.py --anti-gaming PASS).
+  Unrefereed mathematical results checked with Lean 4.34.1. Version 0.6.0 adds four standalone Ruzsa number bundles, including 149 exact certificates across 72 moduli. Separate empirical summaries report Ruzsa and square-root chain computations.
 keywords:
   - Lean 4
   - formal verification

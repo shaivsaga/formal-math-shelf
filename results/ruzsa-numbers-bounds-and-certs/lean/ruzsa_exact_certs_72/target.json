@@ -1,0 +1,30 @@
+{
+  "target": "Arxiv.«2606.11069».ruzsa_exact_six_round5",
+  "path": "FormalConjectures/Arxiv/2606.11069/RuzsaNumbers.lean",
+  "upstream_sha256": "1dfdc831399794fde0d3a48e8248910835479fb273343167da41e0cf068dba56",
+  "reference_mode": "standalone",
+  "imports": [
+    "Mathlib.Data.Finset.Prod",
+    "Mathlib.Data.Finset.Lattice.Fold",
+    "Mathlib.Basic.Real.Basic",
+    "Mathlib.Analysis.Real.Sqrt",
+    "Mathlib.Order.Lattice.Nat",
+    "Mathlib.Algebra.Ring.Parity",
+    "Mathlib.Data.Nat.ModEq",
+    "Mathlib.Algebra.Order.BigOperators.Group.Finset",
+    "Mathlib.Algebra.Order.Chebyshev",
+    "Mathlib.Tactic.Linarith",
+    "Mathlib.Tactic.Ring",
+    "Mathlib.Tactic.FieldSimp",
+    "Mathlib.Tactic.Positivity"
+  ],
+  "defs": [
+    "Arxiv.«2606.11069».sigma",
+    "Arxiv.«2606.11069».IsBounded",
+    "Arxiv.«2606.11069».ruzsaNumber",
+    "Arxiv.«2606.11069».extremalSets",
+    "Arxiv.«2606.11069».gap",
+    "Arxiv.«2606.11069».largestGap",
+    "Arxiv.«2606.11069».evenProportion"
+  ]
+}
