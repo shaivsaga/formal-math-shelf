@@ -1,0 +1,95 @@
+{
+  "bundle_skilling4d_140": {
+    "target": "Arxiv.«2603.22010».bollobas_meir_four_bound_skilling",
+    "bound": "(140 : ℝ)",
+    "grade": "PASS",
+    "replay": "PASS",
+    "receipt_sha256": "e2937b327d9211ac6dc0bb50248d0a791d905f43c06cc0750abe10d21a46112d",
+    "solution_sha256": "4663a571489552bdf4f2238b7f9080e19a3f64327fdd979f23eb862003cfd9a0",
+    "object_sha256": "aa79c47de2e77c85707ab9061b8307b17bab0003f629ca47bd9d009699692522",
+    "pinned_formula_identical": true,
+    "regenerated_identical": true,
+    "probe": "verify_skilling4d_140.log",
+    "probe_sha256": "443f8cc158247a77666c3556e3e07a6a01ea295c8d31c028844526d5b56b1816",
+    "independent_axioms": {
+      "Arxiv.«2603.22010».Skilling.certificate": [
+        "propext"
+      ],
+      "Arxiv.«2603.22010».Skilling.tour_of_cert": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Arxiv.«2603.22010».bollobas_meir_four_bound_skilling": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "grader_seconds": 40.245,
+    "replay_seconds": 20.055,
+    "peak_rss_kib": 3566344
+  },
+  "bundle_skilling4d": {
+    "target": "Arxiv.«2603.22010».bollobas_meir_four_bound_skilling",
+    "bound": "(1815 : ℝ) / 13",
+    "grade": "PASS",
+    "replay": "PASS",
+    "receipt_sha256": "10cdbf16a5ab930c5159123c4701b38f319c52bc15b33bf8e5da64bde866398b",
+    "solution_sha256": "cf7bb4196f4b9f5047be8181cda630b5d6d0662a23e1d8806eb12d06be037ed2",
+    "object_sha256": "7e9d34f6ff5d3e49438201cef4e3242b2ce78625971aeaa4ce4633ded49b5040",
+    "pinned_formula_identical": true,
+    "regenerated_identical": true,
+    "probe": "verify_skilling4d.log",
+    "probe_sha256": "443f8cc158247a77666c3556e3e07a6a01ea295c8d31c028844526d5b56b1816",
+    "independent_axioms": {
+      "Arxiv.«2603.22010».Skilling.certificate": [
+        "propext"
+      ],
+      "Arxiv.«2603.22010».Skilling.tour_of_cert": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Arxiv.«2603.22010».bollobas_meir_four_bound_skilling": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "grader_seconds": 44.141,
+    "replay_seconds": 18.453,
+    "peak_rss_kib": 3824436
+  },
+  "bundle_cyclic4d": {
+    "target": "Arxiv.«2603.22010».bollobas_meir_four_bound_cyclic",
+    "bound": "(50176 : ℝ) / 487",
+    "grade": "PASS",
+    "replay": "PASS",
+    "receipt_sha256": "1e0b5075b7e84dce933ea19d8998353e358e7f10d65ccf26c0fc42e87c6046f0",
+    "solution_sha256": "e6d3a8d48ad52a364eeee3082231d5a690f14aaec230a168857928db0cdff004",
+    "object_sha256": "0f17c3e39a18f7c0c8751040c57dca58d671cf9adf2d5978b723db32cd9a28d8",
+    "pinned_formula_identical": true,
+    "regenerated_identical": true,
+    "probe": "verify_cyclic4d.log",
+    "probe_sha256": "1b21a032b7aef89c89629bba62e21d0c8da613949c58f89ab0b904bb48ac1510",
+    "independent_axioms": {
+      "Arxiv.«2603.22010».CyclicFour.certificate": [
+        "propext"
+      ],
+      "Arxiv.«2603.22010».CyclicFour.tour_of_cert": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Arxiv.«2603.22010».bollobas_meir_four_bound_cyclic": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    },
+    "grader_seconds": 62.795,
+    "replay_seconds": 35.779,
+    "peak_rss_kib": 4759608
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "4": {
+    "snapshot_sha256": "8cdc60c93ccef84b90bf3d3d9619f0582731f8064a3c92cbcac3ea54f6b40896",
+    "solution_sha256": "ee43062d97ca485deb38dceeca5168903ae0f9abf09c50547ce2802a8033f3b6",
+    "challenge_sha256": "d21f4fb754f8373054468079f559495578c0d32a1b3a6c1ef1dc4226ac116259",
+    "target": "Arxiv.«2603.22010».bollobas_meir_four_bound_78_4",
+    "constant": "7840000001/100000000",
+    "nodes": 11592,
+    "grouped_tests": 1895,
+    "joint_count": 6,
+    "upstream_tourSum_sha256": "c7207ec401f9c0b31d6321ea2f2cb1a5bdd90055321ca92d32a772f9b45d06d9",
+    "status": "PASS",
+    "axiom_probe": [
+      "'Arxiv.«2603.22010».FrameFour.certificate' depends on axioms: [propext]",
+      "'Arxiv.«2603.22010».FrameFour.tour_of_cert' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Arxiv.«2603.22010».bollobas_meir_four_bound_78_4' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "olean_sha256": "99cd83623071aac969074432141c07f81f1ddb4bf5180b5461bb8a1860a2c9bf",
+    "grader_exit": 0,
+    "grader_wall_seconds": 94.046,
+    "leanchecker_exit": 0,
+    "leanchecker_seconds": 59.166,
+    "grader_subprocess_seconds": 91.901
+  },
+  "3": {
+    "snapshot_sha256": "75cff5952f404bc008a6e9e3924fb622ab98ca527f5ea4530fbbb94734df6612",
+    "solution_sha256": "5783e68ad4bd6b6b2021ffba4046a38b58ccb30938340dc8777004497679b3c0",
+    "challenge_sha256": "3f1a81cdc2eb3326d045739a04b1e464474b0a23609e669f33f63ea6c59e5a32",
+    "target": "Arxiv.«2603.22010».bollobas_meir_three_bound_16_95",
+    "constant": "847548949/50000000",
+    "nodes": 7506,
+    "grouped_tests": 1130,
+    "joint_count": 16,
+    "upstream_tourSum_sha256": "c7207ec401f9c0b31d6321ea2f2cb1a5bdd90055321ca92d32a772f9b45d06d9",
+    "status": "PASS",
+    "axiom_probe": [
+      "'Arxiv.«2603.22010».FrameThree.certificate' depends on axioms: [propext]",
+      "'Arxiv.«2603.22010».FrameThree.tour_of_cert' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Arxiv.«2603.22010».bollobas_meir_three_bound_16_95' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "olean_sha256": "ba1bb2f3b0b56bf03440c02f6335f15fa76d25a226b940d0328c06887677c012",
+    "grader_exit": 0,
+    "grader_wall_seconds": 101.526,
+    "leanchecker_exit": 0,
+    "leanchecker_seconds": 19.899,
+    "grader_subprocess_seconds": 42.761
+  },
+  "5": {
+    "snapshot_sha256": "c900982fd4d911efcc3f741368d0498be2604d68c45e8a4cc82aa598bd3a6d43",
+    "solution_sha256": "1cef2877b8c6b7f3b0cb5173b71d70f63e1f9c2c88ad59dfb01630fb3b529420",
+    "challenge_sha256": "b6fdbbb5300dc9361f4df2655323397e284bb4be046f2a321828ffc34635e73f",
+    "target": "Arxiv.«2603.22010».bollobas_meir_five_bound_455_87",
+    "constant": "455870433/1000000",
+    "nodes": 146940,
+    "grouped_tests": 8597,
+    "joint_count": 68,
+    "upstream_tourSum_sha256": "c7207ec401f9c0b31d6321ea2f2cb1a5bdd90055321ca92d32a772f9b45d06d9",
+    "status": "PASS",
+    "axiom_probe": [
+      "'Arxiv.«2603.22010».FrameFive.certificate' depends on axioms: [propext]",
+      "'Arxiv.«2603.22010».FrameFive.tour_of_cert' depends on axioms: [propext, Classical.choice, Quot.sound]",
+      "'Arxiv.«2603.22010».bollobas_meir_five_bound_455_87' depends on axioms: [propext, Classical.choice, Quot.sound]"
+    ],
+    "olean_sha256": "e40b5efbc5b51704490308aee29ddffddefa94f553c97a045b55b91b482a60fe",
+    "grader_exit": 0,
+    "grader_wall_seconds": 43.865,
+    "leanchecker_exit": 0,
+    "leanchecker_seconds": 17.015,
+    "grader_subprocess_seconds": 41.656
+  }
+}

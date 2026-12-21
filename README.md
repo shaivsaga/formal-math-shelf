@@ -2,6 +2,21 @@
 
 Unrefereed mathematics checked in Lean `v4.34.1` with Mathlib at `d13f23b723b8a846827a245b89c10fc7d3f11612`. [Zenodo Concept DOI](https://doi.org/10.5281/zenodo.25416057)
 
+## v0.7.0 · Bollobás–Meir Euclidean TSP bounds · 2026-12-21
+
+[Six standalone Lean bundles](results/bollobas-meir-bounds/README.md) · [Grading and replay receipt](results/bollobas-meir-bounds/RECEIPT.md)
+
+| Lean result | Exact bound | Comparison & scope |
+| --- | --- | --- |
+| `k = 3`, `n ≤ 4` | `2^(7/2)` (`8√2 ≈ 11.3137`) | Sharp extremal upper bound (attained by the parity tetrahedron). No prior proof found in the five-surface audit. |
+| `k = 3`, `n ≤ 5` | `2^(7/2)` (`8√2 ≈ 11.3137`) | Sharp extremal upper bound via pure-kernel certificate (`335` classes, `379` leaves, `24,256` checks). No prior proof found. |
+| `k = 3`, all `n` | `169369519/10^7` (`16.9370`) | 4-state cyclic curve; `5.21×` sharper than Gordeev Thm 1.9(a) (`88.18`, `t=1`); below Malykhin–Shchepin Spring + close (`< 18.829`). |
+| `k = 4`, all `n` | `1518924509/(2·10^7)` (`75.9462`) | `4.74×` sharper than Gordeev Thm 1.9(a) (`360`, `t=2`); does **not** beat the closed-tour bound (`< 64.999`) implied by Malykhin–Shchepin (`D_4 < 61.936`). |
+| `k = 5`, all `n` | `33039360303/10^8` (`330.3936`) | `4.66×` sharper than Gordeev Thm 1.9(a) (`1,540.47`, `t=2`). |
+| `k = 6`, all `n` | `2560` | `2.80×` sharper than Gordeev Thm 1.9(a) (`7,168`, `t=3`); below Hilbert×Spring + close (`< 5,412.677`). |
+
+All six bundles match the pinned `tourSum` definition verbatim (`cf95275ab9c511809aadb90ee53855a2c9054188`), passed `grader.py --anti-gaming --reference-mode standalone` and independent `leanchecker` replay in Lean `v4.34.1`, and use only `[propext, Classical.choice, Quot.sound]`. Both unrestricted upstream conjectures in `FormalConjectures/Arxiv/2603.22010/BollobasMeir.lean` remain **OPEN** (`bollobas_meir_three` and `bollobas_meir`).
+
 ## v0.6.0 · Ruzsa numbers · 2026-12-21
 
 [Four standalone Lean bundles](results/ruzsa-numbers-bounds-and-certs/README.md) · [Grading and replay receipt](results/ruzsa-numbers-bounds-and-certs/RECEIPT.md)

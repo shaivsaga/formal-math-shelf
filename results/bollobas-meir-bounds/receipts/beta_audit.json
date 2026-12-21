@@ -1,0 +1,69 @@
+{
+  "bundle_beta": {
+    "target": "Arxiv.«2603.22010».bollobas_meir_three_bound_beta",
+    "grade": "PASS",
+    "replay": "PASS",
+    "object_sha256": "e70448616ccc3acbd3d5c9dd92d21d74ecaa35be3480f593a8fb6a44318f4c7e",
+    "pinned_formula_identical": true,
+    "regenerated_identical": true,
+    "probe": "verify_beta.log",
+    "probe_sha256": "500cbf2fd404c37fb509b10b65897f0006a9c089ca88b2bfa7b12759f232e0c9",
+    "independent_axioms": {
+      "Arxiv.«2603.22010».Beta.certificate": [
+        "propext"
+      ],
+      "Arxiv.«2603.22010».Beta.certificate5": [
+        "propext"
+      ],
+      "Arxiv.«2603.22010».Beta.faces": [
+        "Quot.sound",
+        "propext"
+      ],
+      "Arxiv.«2603.22010».Beta.tour_of_cert": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Arxiv.«2603.22010».bollobas_meir_three_bound_beta": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Arxiv.«2603.22010».bollobas_meir_three_bound_beta_five_levels": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Arxiv.«2603.22010».Beta.joint_closed": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  },
+  "bundle_beta_fine": {
+    "target": "Arxiv.«2603.22010».bollobas_meir_three_bound_beta_fifteen_levels",
+    "grade": "PASS",
+    "replay": "PASS",
+    "object_sha256": "395c803ca8c24cd983b90ca0aa0893e372c2d8daf71db2dd92a64497fa0987df",
+    "pinned_formula_identical": true,
+    "regenerated_identical": true,
+    "probe": "verify_fine_standalone.log",
+    "probe_sha256": "acf061a374583daba42db50ff6a35bb99affbd36018d107e9c85ef20866221c3",
+    "independent_axioms": {
+      "Arxiv.«2603.22010».Beta.certificate15": [
+        "propext"
+      ],
+      "Arxiv.«2603.22010».Beta.tour_of_cert": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ],
+      "Arxiv.«2603.22010».bollobas_meir_three_bound_beta_fifteen_levels": [
+        "Classical.choice",
+        "Quot.sound",
+        "propext"
+      ]
+    }
+  }
+}
